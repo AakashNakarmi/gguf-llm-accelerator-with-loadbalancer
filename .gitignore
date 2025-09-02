@@ -1,0 +1,41 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Model files
+*.gguf
+*.bin
+*.model
+*.safetensors
+*.h5
+*.pkl
+
+# Data files
+*.csv
+data/
+datasets/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Logs
+*.log
+logs/
+
+# Environment files
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+Phi-3-mini-4k-instruct-fp16.gguf
